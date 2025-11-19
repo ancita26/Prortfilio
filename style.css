@@ -1,0 +1,69 @@
+:root {
+  --bg: #eef6ff;   
+  --primary: #1f6feb;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,Arial;}
+body{background:var(--bg);color:#111;line-height:1.5}
+.header{background:white;box-shadow:0 1px 6px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:1100px;margin:0 auto}
+.logo-heading{font-size:20px}
+.menu-list{list-style:none;display:flex;gap:16px}
+.menu-list a{text-decoration:none;color:inherit;padding:8px}
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+
+  
+  background-image: url("assets/bgim.webp");
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;
+
+
+  background-color: rgba(255,255,255,0.7);
+  background-blend-mode: lighten;
+
+  min-height: 70vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero h1{font-size:36px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:20px;max-width:1100px;margin:0 auto}
+.card{background:white;padding:12px;border-radius:8px;box-shadow:0 6px 18px rgba(20,20,40,.06);text-align:center}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.services {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+.service-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.service-icon {
+  font-size: 40px;
+  color: #1f6feb;
+  margin-bottom: 10px;
+}
+.contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contact-info {
+  margin-top: 15px;
+  line-height: 1.7;
+  font-size: 18px;
+}
